@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Adilson Capaia
 
-<!--
-**AdilsonCapaia/AdilsonCapaia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tech lead on Dynamics 365 and Power Platform. I speak at community events and write about what I learn while building with Power Apps CodeApps, Dataverse and Copilot Studio.
 
-Here are some ideas to get you started:
+## Find me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Blog: [The Rational Developer](https://therationaldeveloper.com)
+- YouTube: [Copilot Studio, Standard vs. GHC Harness](https://www.youtube.com/playlist?list=PLGh7HR0zPTL4)
+- LinkedIn: [Adilson Capaia](https://www.linkedin.com/in/adilson-capaia/)
+
+## What's here
+
+- [DocusignForD365](https://github.com/AdilsonCapaia/DocusignForD365): Dataverse plugin with Custom APIs to send D365 records for e-signature through DocuSign.
+- Product feedback on [microsoft/PowerAppsCodeApps](https://github.com/microsoft/PowerAppsCodeApps): issues [#451](https://github.com/microsoft/PowerAppsCodeApps/issues/451), [#455](https://github.com/microsoft/PowerAppsCodeApps/issues/455) and [#456](https://github.com/microsoft/PowerAppsCodeApps/issues/456), found while building a conference demo.
