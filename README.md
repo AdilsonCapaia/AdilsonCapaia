@@ -2,7 +2,7 @@
 
 Tech Lead D365 & Power Platform.
 
-Blogger and founder of "The Rational Developer" blog, I'm old school in the AI era - maintaining a Craftsmanship approach while staying pragmatic and modern. Passionate about Microsoft technologies, with 8+ years of experience across D365, Power Platform, .NET, and Azure, I evangelize my audience by tackling essential topics without the "Bullshit".
+Blogger and founder of "The Rational Developer" blog, I'm old school in the AI era - maintaining a Craftsmanship approach while staying pragmatic and modern. Passionate about Microsoft technologies, with 8+ years of experience across D365, Power Platform, .NET, and Azure, I evangelize my audience by tackling essential topics "sans détour".
 
 ## Find me
 
