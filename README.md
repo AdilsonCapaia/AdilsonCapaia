@@ -1,6 +1,8 @@
 # Hi, I'm Adilson Capaia
 
-Tech lead on Dynamics 365 and Power Platform. I speak at community events and write about what I learn while building with Power Apps CodeApps, Dataverse and Copilot Studio.
+Tech Lead D365 & Power Platform.
+
+Blogger and founder of "The Rational Developer" blog, I'm old school in the AI era - maintaining a Craftsmanship approach while staying pragmatic and modern. Passionate about Microsoft technologies, with 8+ years of experience across D365, Power Platform, .NET, and Azure, I evangelize my audience by tackling essential topics without the "Bullshit".
 
 ## Find me
 
